@@ -184,7 +184,7 @@ function SkillCard({ skill }: { skill: Skill }) {
 
 export default function SkillsPage() {
   return (
-    <main className="   min-h-screen overflow-hidden  px-0 py-12 text-white sm:px-8 lg:px-12">
+    <main className="   min-h-screen overflow-hidden  px-0 py-20 md:py-12 text-white sm:px-8 lg:px-12">
       <section className="mx-auto max-w-7xl">
         <div className="mb-10 w-full   ">
           {/* <p className="mb-3 font-mono text-xs uppercase tracking-[0.35em] text-white/70">

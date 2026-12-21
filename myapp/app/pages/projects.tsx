@@ -71,11 +71,11 @@ const Projects = () => {
     <section className="w-full bg-[#EEECE6]">
       <div className="relative">
        
-<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-r-2 border-b-2 border-[#0F6292]">
+<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-r-[0.2vw] border-b-[0.2vw] border-[#0F6292]">
   {cards.map((card, index) => (
     <div
       key={index}
-      className={`border-l-2 border-t-2 border-[#0F6292] overflow-hidden flex flex-col ${
+      className={`border-l-[0.2vw] border-t-[0.2vw] border-[#0F6292] overflow-hidden flex flex-col ${
         getVisibilityClass(index)
       }`}
     >
@@ -89,23 +89,25 @@ const Projects = () => {
   }}
 >
   <div className="w-full bg-black overflow-hidden shadow-2xl shadow-black ">
-    <a href={card.link} target="_blank" rel="noopener noreferrer" className="bg-red-900 ">
+    <a href={card.link} target="_blank" rel="noopener noreferrer" className="bg-red- ">
       <ProjectThumbnail image={card.bg} video={card.video} alt={card.title} />
     </a>
   </div>
 </div>
 
       {/* Content */}
-      <div className="bg-[#EEECE6] px-4  min-h-[220px] flex flex-col justify-center gap-2 md:gap-5">
-        <span className="text-orange-500 text-sm font-medium">
+      <div className="bg-[#EEECE6] p-[4vw] md:p-[2.5vw] lg:p-[1vw]  
+       min-h-[30vw] md:min-h-fit flex flex-col justify-center gap-2 md:gap-[1.2vw]">
+        <span className="text-orange-500   text-[3vw] md:text-[1.6vw] lg:text-[1vw] font-medium">
           Featured Project
         </span>
 
-        <h2 className=" text-2xl xl:text-3xl font-semibold text-black">
+        <h2 className=" text-2xl xl:text-[2vw] font-semibold text-black">
           {card.title}
         </h2>
 
-        <p className="  text-neutral-600 leading-6">
+        <p className="  text-neutral-600 leading-[4vw] md:leading-[2.7vw] lg:leading-[1.7vw] text-[3vw] md:text-[2vw]
+                       lg:text-[1.2vw]">
           {card.description}
         </p>
       </div>
