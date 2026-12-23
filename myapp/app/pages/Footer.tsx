@@ -168,8 +168,8 @@ const Footer = () => {
   return (
     <>
       {/* Mobile Footer */}
-      <footer className="md:hidden h-[33.333vh] min-h-[160px] w-full bg-[#EEECE6] border-black/20 border-t-[1px] text-white flex flex-col justify-center items-center gap-5">
-        <h2 className="text-2xl font-bold tracking-wide">CONTACTS</h2>
+      <footer className="md:hidden h-[33.333vh] min-h-[160px] w-full bg-[#EEECE6] border-black/20 border-t-[1px] text-zinc-700 flex flex-col justify-center items-center gap-5">
+        <h2 className="text-2xl font-bold tracking-wide ">CONTACTS</h2>
 
         <div className="flex items-center justify-center gap-5 text-2xl">
           <a
